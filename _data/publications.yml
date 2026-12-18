@@ -1,5 +1,34 @@
 # GENERATED FILE. Do not edit: it is overwritten on every update.
 # Publications shown on this website. Changes are made at the source and arrive here by pull request.
+- id: tsikouras2026-sgd-selects-initialization
+  title: SGD Selects Initialization-Dependent Representation in Overparameterized ReLU Networks
+  authors:
+  - N. Tsikouras
+  - Y. Pantis
+  - A.M. Inane
+  - M. Hamidi
+  - I. Mitliagkas
+  year: 2027
+  status: accepted
+  venue: iclr
+  arxiv: '2611.30467'
+  url: https://openreview.net/forum?id=89FRXvSV2e
+  topics:
+  - optimization
+- id: liu2026-balancing-structure-stability
+  title: Balancing Structure and Stability in Leaderboards with Quantal Response Equilibrium
+  authors:
+  - Z. Liu
+  - Y. Makhija
+  - I. Mitliagkas
+  - S. Lacoste-Julien
+  - G. Gidel
+  year: 2027
+  status: accepted
+  venue: iclr
+  url: https://openreview.net/forum?id=4tcGDndZ3a
+  topics:
+  - games
 - id: liu2026-surrogate-perspective-convergence
   title: A Surrogate Perspective on Convergence of Fixed-Target DQN
   authors:
@@ -1096,19 +1125,6 @@
   - generalization
   featured: true
   summary: 'Selecting a subset with the lowest population error is impossible without a validation set much larger than the training set. We target faithfulness instead: a subset whose trained model stays close to the one trained on all the data. Modelling training as Langevin dynamics, we bound this gap by the accumulated gradient discrepancy, show that minimizing it is NP-hard, and give a swap-based local search that tightens the bound and can refine the output of any selector.'
-- id: tsikouras2026-sgd-selects-initialization
-  title: SGD Selects Initialization-Dependent Representation in Overparameterized ReLU Networks
-  authors:
-  - N. Tsikouras
-  - Y. Pantis
-  - A.M. Inane
-  - M. Hamidi
-  - I. Mitliagkas
-  year: 2026
-  status: preprint
-  arxiv: '2611.30467'
-  topics:
-  - optimization
 - id: naganuma2026-which-geometry-which
   title: Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training
   authors:
