@@ -1,5 +1,7 @@
 # News items, newest first. date: YYYY-MM. text: HTML allowed.
 # The home page shows the most recent ones; /news/ shows all.
+- date: 2026-12
+  text: 'Two papers accepted at ICLR 2027, on <a href="https://openreview.net/forum?id=89FRXvSV2e">how SGD selects representations in overparameterized ReLU networks</a> and on <a href="https://openreview.net/forum?id=4tcGDndZ3a">stable leaderboards with quantal response equilibrium</a>.'
 - date: 2026-10
   text: '<a href="https://openreview.net/forum?id=kpwFUoS46p">A Surrogate Perspective on Convergence of Fixed-Target DQN</a> accepted at NeurIPS 2026.'
 - date: 2026-10
