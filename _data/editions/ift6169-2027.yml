@@ -3,23 +3,23 @@
 # Session fields: dates, topic, kind (exam|break|presentations|project), materials [{label, url}], reading (Markdown).
 # File names for notes and slides go by topic, not lecture number: /ift6169-2027/notes-<topic>.pdf (see UPDATING.md).
 schedule:
-- part: First half — Core theory spine
-  note: Systematic foundation in deep learning theory, examined on the March 9 midterm. Convex analysis and basic learning theory are refreshed through the pre-semester self-assessment.
+- part: First half — Core theory spine and Phase 1 labs
+  note: "Systematic foundation in deep learning theory, examined on the March 9 midterm, paired with weekly theory-Sensor labs on thin, tool-agnostic harnesses. Optional pre-semester Lab 0 (early January) covers Antigravity free-tier / Mila Qwen onboarding, harness primer, and the Socratic TUTOR skill — take the 1-hour self-assessment AI-free first. Convex analysis and basic learning theory are refreshed via the self-assessment."
   sessions:
   - dates: [Jan 12, Jan 14]
-    topic: "Week 1 — Introduction: approximation, optimization, generalization, and where classical answers break (Thu Jan 14: Prerequisite Quiz 1)"
+    topic: "Week 1 — Introduction: Big Questions, three pillars, and where classical answers break (Thu Jan 14: 15m Error-Detection Pre-Test + Prerequisite Quiz 1, demo, Lab 1 trace observation; individual, free tier / Qwen)"
   - dates: [Jan 19, Jan 21]
-    topic: "Week 2 — Optimization toolbox: gradient descent, SGD, PL condition, gradient flow (Tue Jan 19: Prerequisite Quiz 2; acceleration as pre-reading)"
+    topic: "Week 2 — Optimization toolbox: gradient descent, SGD, PL condition, gradient flow (Tue Jan 19: Prerequisite Quiz 2; acceleration as pre-reading). Lab 2: separate generation from verification, sycophancy & fluently wrong rebuttals (individual, last free-tier lab)"
   - dates: [Jan 26, Jan 28]
-    topic: "Week 3 — Generalization toolbox: uniform convergence, Rademacher complexity, margins, and why they fail"
+    topic: "Week 3 — Generalization toolbox: uniform convergence, Rademacher complexity, margins, and why they fail. Lab 3: proof compression & compute the number (fixed pairs & sponsored Antigravity seats begin)"
   - dates: [Feb 2, Feb 4]
-    topic: "Week 4 — Random features, RKHS and the limits of kernels in high dimension"
+    topic: "Week 4 — Random features, RKHS and the limits of kernels in high dimension. Lab 4: check theorem assumptions against your setting"
   - dates: [Feb 9, Feb 11]
-    topic: "Week 5 — The neural tangent kernel and lazy training"
+    topic: "Week 5 — The neural tangent kernel and lazy training. Lab 5: predict before you look, seeds & intervals"
   - dates: [Feb 16, Feb 18]
-    topic: "Week 6 — Beyond lazy training: mean-field networks and parameterization (muP)"
+    topic: "Week 6 — Beyond lazy training: mean-field networks and parameterization (muP). Lab 6: freeze the evaluator & audit leakage / reward hacks"
   - dates: [Feb 23, Feb 25]
-    topic: "Week 7 — Provable feature learning: single-index models, information exponent, online SGD (Thu Feb 25: project kickoff)"
+    topic: "Week 7 — Provable feature learning: single-index models, information exponent, online SGD. Lab 7: check whether it is already known (due Wed Mar 10; Thu Feb 25: project kickoff)"
 - part: Break and midpoint
   sessions:
   - dates: [Mar 2, Mar 4]
@@ -29,27 +29,27 @@ schedule:
     topic: "Midterm exam (closed book, 2 hours, on paper; covers Weeks 1–7)"
     kind: exam
   - dates: [Mar 11]
-    topic: "Formalization workshop: statement formalization in Lean 4"
-- part: Second half — Seminar and advanced topics
-  note: "Tuesdays feature paired student paper presentations on pre-approved advanced and frontier topics (multi-index models and computational limits, grokking, edge of stability, expressivity, stability and information-theoretic bounds, transformers and in-context learning, optimization at LLM scale, diffusion). Thursdays combine compact theory anchors with guided lab and project studio."
+    topic: "Lab 7 debrief & Lab 8: formalization workshop — statement formalization in Lean 4 (formal Sensors; in-class check-off)"
+- part: Second half — Seminar and Phase 2 open blocks
+  note: "Tuesdays feature a 15-minute quiz plus paired student paper presentations on pre-approved advanced and frontier topics (multi-index models and computational limits, grokking, edge of stability, expressivity, stability and information-theoretic bounds, transformers and in-context learning, optimization at LLM scale, diffusion). Thursdays combine compact theory anchors with guided studio for two 2-week Phase 2 blocks."
   sessions:
   - dates: [Mar 16, Mar 23]
     topic: "Paired student paper presentations (Weeks 9–10)"
     kind: presentations
   - dates: [Mar 18, Mar 25]
-    topic: "Implicit bias and training dynamics (compact theory anchor and studio)"
+    topic: "Implicit bias and training dynamics — Phase 2 Block 1: strong inference, negative controls, outcome labels (incl. settled NO), intermediate sanity certificates & fresh restarts"
   - dates: [Mar 30, Apr 6]
     topic: "Paired student paper presentations (Weeks 11–12)"
     kind: presentations
   - dates: [Apr 1, Apr 8]
-    topic: "Modern generalization (interpolation, non-vacuous PAC-Bayes) and theory of scaling laws (compact theory anchor and studio)"
+    topic: "Modern generalization (interpolation, non-vacuous PAC-Bayes) and theory of scaling laws — Phase 2 Block 2: forking-path audit, incumbent re-scoring & paper-style AI disclosure"
 - part: Projects
   sessions:
   - dates: [Apr 13]
     topic: One-on-one discussions and project presentations
     kind: project
   - dates: [Apr 15]
-    topic: Final project poster session and closing synthesis
+    topic: "Final project poster session, 15-minute Error-Detection Post-Test, and closing synthesis"
     kind: project
 references:
 - "[Learning Theory from First Principles](https://www.di.ens.fr/~fbach/ltfp_book.pdf), Francis Bach. MIT Press, 2024 (free PDF)."
